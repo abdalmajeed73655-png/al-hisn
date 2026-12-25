@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-hisn-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="الحصن — تطبيق بسيط وهادئ لأذكار المسلم اليومية من حصن المسلم، مع عدّاد وسبحة إلكترونية وبحث بدون تشكيل ويعمل بدون إنترنت." />
+  <meta name="theme-color" content="#1D5C4B" />
+  <title>الحصن — أذكار المسلم اليومية</title>
+  <link rel="icon" type="image/jpeg" href="./icon.jpg" />
+  <link rel="apple-touch-icon" href="./icon.jpg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="font-naskh hisn-pattern">
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-group">
+        <div class="brand-mark" id="brandMark">
+          <img src="./icon.jpg" alt="أيقونة تطبيق الحصن" class="brand-icon-img" />
+        </div>
+        <div style="min-width:0">
+          <h1 class="brand-title" id="brandTitle">الحصن</h1>
+          <p class="brand-sub" id="brandSub">حصن المسلم</p>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <button data-nav="home" class="active"><span data-nav-icon="home"></span><span data-nav-label="navHome">الرئيسية</span></button>
+        <button data-nav="tasbih"><span data-nav-icon="tasbih"></span><span data-nav-label="navTasbih">السبحة</span></button>
+        <button data-nav="search"><span data-nav-icon="search"></span><span data-nav-label="navSearch">البحث</span></button>
+        <button data-nav="favorites"><span data-nav-icon="favorites"></span><span data-nav-label="navFav">المفضلة</span></button>
+        <button data-nav="settings"><span data-nav-icon="settings"></span><span data-nav-label="navSettings">الإعدادات</span></button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="langToggleBtn" title="Language / اللغة">EN</button>
+        <button class="icon-btn" id="themeToggleBtn" title="Theme"></button>
+      </div>
+    </header>
+
+    <div class="reminder-banner" id="reminderBanner" role="status"></div>
+
+    <main>
+      <section class="view active" id="view-home"></section>
+      <section class="view" id="view-reader"></section>
+      <section class="view" id="view-tasbih"></section>
+      <section class="view" id="view-search"></section>
+      <section class="view" id="view-favorites"></section>
+      <section class="view" id="view-settings"></section>
+    </main>
+
+    <footer class="app-footer" id="appFooter">
+      <p class="app-footer-main" id="footerDedication">صدقة جارية عن والدي عمر يسلم المشجري</p>
+      <p class="app-footer-sub" id="footerDedicationEn" style="display:none">Ongoing charity (Sadaqah Jariyah) for my father Omar Yaslam Al-Mashjari</p>
+    </footer>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button data-nav="home" class="active">
+      <span class="nav-icon-wrap" data-nav-icon="home"></span>
+      <span data-nav-label="navHome">الرئيسية</span>
+    </button>
+    <button data-nav="tasbih">
+      <span class="nav-icon-wrap" data-nav-icon="tasbih"></span>
+      <span data-nav-label="navTasbih">السبحة</span>
+    </button>
+    <button data-nav="search">
+      <span class="nav-icon-wrap" data-nav-icon="search"></span>
+      <span data-nav-label="navSearch">البحث</span>
+    </button>
+    <button data-nav="favorites">
+      <span class="nav-icon-wrap" data-nav-icon="favorites"></span>
+      <span data-nav-label="navFav">المفضلة</span>
+    </button>
+    <button data-nav="settings">
+      <span class="nav-icon-wrap" data-nav-icon="settings"></span>
+      <span data-nav-label="navSettings">الإعدادات</span>
+    </button>
+  </nav>
+
+  <!-- Share Text / PNG Image Modal -->
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true">
+    <div class="modal-sheet" id="shareModalBody"></div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true">
+    <div class="modal-sheet" style="max-width:360px;text-align:center">
+      <h3 id="confirmModalTitle" style="margin:0 0 8px;font-size:1.05rem">تأكيد</h3>
+      <p id="confirmModalMsg" class="muted-note" style="font-size:0.88rem;margin:0 0 18px"></p>
+      <div style="display:flex;justify-content:center;gap:10px">
+        <button class="pill-btn" id="confirmCancelBtn">إلغاء</button>
+        <button class="pill-btn primary" style="background:var(--hisn-danger);border-color:var(--hisn-danger)" id="confirmOkBtn">تأكيد</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
