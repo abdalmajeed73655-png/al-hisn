@@ -6,7 +6,7 @@
 
 ## روابط التطبيق
 - **تطبيق الويب (لآيفون وأندرويد والكمبيوتر):** https://abdalmajeed73655-png.github.io/al-hisn/
-- **تحميل مباشر لتطبيق أندرويد (APK):** https://github.com/abdalmajeed73655-png/al-hisn/releases/latest/download/al-hisn.apk
+- **تحميل مباشر لتطبيق أندرويد (APK):** https://abdalmajeed73655-png.github.io/al-hisn/download/al-hisn.apk
 
 ## أبرز المزايا
 - **134 ذكرًا ودعاءً مشكولًا بالكامل:** أذكار الصباح، المساء، بعد الصلاة، الأذان، النوم، الاستيقاظ، و11 بابًا للأدعية.
