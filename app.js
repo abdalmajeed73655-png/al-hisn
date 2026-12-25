@@ -574,7 +574,6 @@
     el.innerHTML = `
       <div class="entry-dedication">
         <p class="entry-dedication-ar">صدقة جارية عن والدي عمر يسلم المشجري</p>
-        <p class="entry-dedication-sub">${state.lang === 'ar' ? 'رحمه الله وأسكنه فسيح جناته' : 'Ongoing charity (Sadaqah Jariyah) for my father Omar Yaslam Al-Mashjari'}</p>
       </div>
 
       <section class="hero-banner">
